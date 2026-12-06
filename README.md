@@ -158,7 +158,7 @@ AI-powered government scheme discovery platform designed to help users discover 
 
 **Next.js · TypeScript · MongoDB · NextAuth**
 
-<a href="[https://yojana-saarthi.vercel.app/](https://yojna-saarthi.vercel.app/)">
+<a href="https://yojna-saarthi.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE_DEMO-2EA44F?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
